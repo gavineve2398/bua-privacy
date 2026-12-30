@@ -41,7 +41,7 @@ a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:
 </header>
 <div class="card">
 <h2>What Bua keeps, in short</h2>
-<p>Your progress is saved on your phone. If you sign in, Bua also keeps your email, name, handle, home county and progress online with your account. As a guest, nothing leaves your phone unless you choose to share it.</p>
+<p>Your progress is saved on your phone. If you sign in, Bua also keeps your email, name, handle, home county and progress online with your account. As a guest, nothing about you or how you play leaves your phone unless you choose to share it. If the app breaks, it sends us a short report that doesn't say who you are.</p>
 </div>
 <div class="card" id="delete">
 <h2>Delete your Bua account</h2>
@@ -77,12 +77,12 @@ a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:
 <li>No phone number or contacts, and no email address unless you sign in with Google</li>
 <li>No record of where you are or where you have been: your location is never saved or sent</li>
 <li>No camera, microphone or photos</li>
-<li>No adverts, tracking or usage statistics</li>
+<li>No adverts, tracking or usage statistics. The only thing sent without your asking is a report when the app breaks, described below</li>
 </ul>
 </section>
 <section>
 <h2>Signing in and your account</h2>
-<p>You can use Bua as a guest, with no account. Everything then stays on this phone.</p>
+<p>You can use Bua as a guest, with no account. Your progress then stays on this phone.</p>
 <p>Accounts are run on Supabase, the service Bua uses for sign-in and storage. You sign in with Google: Bua receives your email address from Google and never your Google password. Bua has no passwords of its own.</p>
 <p>Other signed-in players can find you by your name, handle or home county. Your email address is never shown to them.</p>
 <p>Your progress is saved online as you play, so it is kept safe with your account and comes back when you sign in on another phone.</p>
@@ -129,6 +129,11 @@ a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:
 <section>
 <h2>Reporting a place</h2>
 <p>The flag on a place's page opens an email to us in your own mail app, naming the place. Nothing is sent unless you send it; if you do, we see your email address and what you wrote.</p>
+</section>
+<section>
+<h2>When the app breaks</h2>
+<p>If Bua crashes or a screen fails, it sends us a report so we can fix it, whether or not you are signed in. The report holds the error, the part of the app it happened in, the app's version, and whether the phone is an iPhone or Android and its system version. It doesn't hold your name, email, account, location or progress.</p>
+<p>Reports are kept on Supabase and deleted after 90 days. We are told about a new fault by an email sent through Resend.</p>
 </section>
 <section>
 <h2>Children</h2>
